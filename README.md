@@ -1,5 +1,5 @@
 
-## Hi there 👋
+
 <p align="center">
   <img src="./background.png" alt="Tô Thành Danh Banner" width="100%" />
 </p>
